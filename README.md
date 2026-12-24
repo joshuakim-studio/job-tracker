@@ -8,7 +8,7 @@ Job Tracker watches company job pages, shows you the openings that fit, and fill
 
 ## Download
 
-Go to [Releases](https://github.com/cksdn2059/job-tracker/releases/tag/v1.0.0) and download [`Job-Tracker-1.0.0-mac.zip`](https://github.com/cksdn2059/job-tracker/releases/download/v1.0.0/Job-Tracker-1.0.0-mac.zip) (about 69 MB).
+Go to [Releases](https://github.com/joshuakim-studio/job-tracker/releases/tag/v1.0.0) and download [`Job-Tracker-1.0.0-mac.zip`](https://github.com/joshuakim-studio/job-tracker/releases/download/v1.0.0/Job-Tracker-1.0.0-mac.zip) (about 69 MB).
 
 The zip contains:
 
