@@ -1,0 +1,79 @@
+# Job Tracker
+
+**A free macOS job search app. Version 1.0.0 (test release).**
+
+Job Tracker watches company job pages, shows you the openings that fit, and fills in the applications. You choose how it applies. To start, you see every answer before anything is sent.
+
+> **Release scope:** This repository hosts the compiled macOS app package. The `v1.0.0` download is `Job-Tracker-1.0.0-mac.zip`, which contains `Job Tracker.app` and `READ ME FIRST.txt`. No Python source code is included in this repository or in the download.
+
+## Download
+
+Go to [Releases](https://github.com/cksdn2059/job-tracker/releases/tag/v1.0.0) and download [`Job-Tracker-1.0.0-mac.zip`](https://github.com/cksdn2059/job-tracker/releases/download/v1.0.0/Job-Tracker-1.0.0-mac.zip) (about 69 MB).
+
+The zip contains:
+
+- `Job Tracker/Job Tracker.app` (compiled macOS app, version 1.0.0)
+- `Job Tracker/READ ME FIRST.txt` (quick start notes)
+
+## Requirements
+
+- A Mac with an Apple chip (M1 or newer)
+- macOS 27
+- An internet connection
+
+Windows and Linux are not supported. This is a test version for Apple silicon Macs.
+
+## How to open it the first time (unsigned app)
+
+This test version is not checked by Apple yet, so your Mac will stop it once. Only go on if you trust the person who gave it to you.
+
+1. Unzip `Job-Tracker-1.0.0-mac.zip` and drag **Job Tracker** into your **Applications** folder.
+2. Double-click **Job Tracker** in Applications. Your Mac says it can't check the app. Close that message (do not choose Move to Trash).
+3. Open **System Settings**, then **Privacy & Security**. Scroll down to the message about Job Tracker and click **Open Anyway**. Enter your Mac password if asked, then click **Open Anyway** again.
+4. Open **Job Tracker** again and follow the setup.
+
+The first time, it also downloads the browser it fills in forms with.
+
+Terminal shortcut (optional): `xattr -dr com.apple.quarantine "/Applications/Job Tracker.app"`
+
+## What it does
+
+- Looks through company job pages and shows you the openings that fit your titles and rules.
+- Screens every posting against your own titles and rules.
+- Fills in job applications for you. You choose how it applies:
+  - **Show me every answer first** (default): it fills in the form and shows you each answer. Nothing is sent until you press Send application.
+  - **Send when I press Apply**: you press Apply on a job, and it is filled in and sent without another check.
+  - **Send strong matches without asking**: jobs that match well are applied to on their own. Everything else still waits for you.
+- Never asks for your Social Security number, date of birth, or bank details.
+- Never signs in to job sites or solves "I'm not a robot" checks for you.
+- Starts with 151 well-known US employers whose public job boards it can read (Greenhouse, Ashby, and Lever). You can add or remove companies in **Settings > Job search**.
+- Keeps running in the menu bar after setup. You can set it to open when you log in and to keep your Mac awake while it is plugged in (Settings > App).
+- AI is optional and off until you add your own key.
+- Stores what you enter on your Mac. Delete everything it keeps: **Settings > Your data > Delete all my data**.
+
+The first-time setup walks you through your resume, your contact details, work authorization and common questions, the job titles you want, and how to apply.
+
+## Privacy and safety
+
+- What you enter stays on your Mac, except what goes on the applications you send and to services you choose to connect.
+- Job Tracker fills in and sends real applications in your name. Start with the default setting, **Show me every answer first**, and only apply to jobs you actually want.
+- You are responsible for following each career site's terms and for the accuracy of everything you submit.
+- Job Tracker is not affiliated with Greenhouse, Ashby, Lever, or any other job board. Company names in the starter list are public information from public job boards.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
+Third-party components bundled inside the app remain under their own licenses. You can read them in the app under **Settings > App > Open-source licenses**.
+
+---
+
+## More from Loomway Studio
+
+Job Tracker is free. If it helped you, these paid templates from the same studio keep the lights on:
+
+- **[Ink & Grid: Interactive Resume Template](https://loomway.gumroad.com/l/ink-and-grid-framer-resume)** (Framer + Print PDF): a Swiss editorial web resume with a case study drawer, light and dark themes, and a one-page print PDF. $34, launch $29.
+- **[Custom Order & Production OS](https://loomway.gumroad.com/l/custom-order-production-os)** (Notion template for custom and handmade shops): order pipeline, proof approval, inventory, and customer message templates. $24, launch $14.
+- **[Seller Profit & Inventory OS](https://loomway.gumroad.com/l/seller-profit-inventory-os)** (Excel and Google Sheets for Etsy and Shopify sellers): paste raw order CSV exports, get real profit, fees, COGS, and stock alerts. $12, launch $9.
+
+See everything at [loomway.gumroad.com](https://loomway.gumroad.com).
