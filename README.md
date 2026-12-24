@@ -15,6 +15,8 @@ The zip contains:
 - `Job Tracker/Job Tracker.app` (compiled macOS app, version 1.0.0)
 - `Job Tracker/READ ME FIRST.txt` (quick start notes)
 
+Also on Gumroad as pay what you want ($0+): [loomway.gumroad.com/l/mac-job-tracker](https://loomway.gumroad.com/l/mac-job-tracker).
+
 ## Requirements
 
 - A Mac with an Apple chip (M1 or newer)
