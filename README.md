@@ -8,7 +8,7 @@ Job Tracker watches company job pages, shows you the openings that fit, and fill
 
 ## Download
 
-Go to [Releases](https://github.com/joshuakim-studio/job-tracker/releases/tag/v1.0.0) and download [`Job-Tracker-1.0.0-mac.zip`](https://github.com/joshuakim-studio/job-tracker/releases/download/v1.0.0/Job-Tracker-1.0.0-mac.zip) (about 69 MB).
+Go to [Releases](https://github.com/joshuakim-studio/job-tracker/releases/tag/v1.0.0) and download [`Job-Tracker-1.0.0-mac.zip`](https://github.com/joshuakim-studio/job-tracker/releases/download/v1.0.0/Job-Tracker-1.0.0-mac.zip) (about 53 MB; about 195 MB once unzipped).
 
 The zip contains:
 
@@ -27,7 +27,7 @@ Windows and Linux are not supported. This is a test version for Apple silicon Ma
 
 This test version is not checked by Apple yet, so your Mac will stop it once. Only go on if you trust the person who gave it to you.
 
-1. Unzip `Job-Tracker-1.0.0-mac.zip` and drag **Job Tracker** into your **Applications** folder.
+1. Double-click `Job-Tracker-1.0.0-mac.zip` to unzip it (or in Terminal: `tar -xf Job-Tracker-1.0.0-mac.zip`), then drag **Job Tracker** into your **Applications** folder.
 2. Double-click **Job Tracker** in Applications. Your Mac says it can't check the app. Close that message (do not choose Move to Trash).
 3. Open **System Settings**, then **Privacy & Security**. Scroll down to the message about Job Tracker and click **Open Anyway**. Enter your Mac password if asked, then click **Open Anyway** again.
 4. Open **Job Tracker** again and follow the setup.
