@@ -1,21 +1,27 @@
 # Job Tracker
 
-**A free macOS job search app. Version 1.0.0 (test release).**
+**A free macOS job search app. Version 1.0.1 (test release).**
 
 Job Tracker watches company job pages, shows you the openings that fit, and fills in the applications. You choose how it applies. To start, you see every answer before anything is sent.
 
-> **Release scope:** This repository hosts the compiled macOS app package. The `v1.0.0` download is `Job-Tracker-1.0.0-mac.zip`, which contains `Job Tracker.app` and `READ ME FIRST.txt`. No Python source code is included in this repository or in the download.
+> **Release scope:** This repository hosts the compiled macOS app package. The release tag is `v1.0.0` and it hosts the current `1.0.1` test build as `Job-Tracker-1.0.1-mac.zip` (the tag name stays `v1.0.0` so existing links keep working). The zip contains `Job Tracker.app` and `READ ME FIRST.txt`. No Python source code is included in this repository or in the download.
 
 ## Download
 
-Go to [Releases](https://github.com/joshuakim-studio/job-tracker/releases/tag/v1.0.0) and download [`Job-Tracker-1.0.0-mac.zip`](https://github.com/joshuakim-studio/job-tracker/releases/download/v1.0.0/Job-Tracker-1.0.0-mac.zip) (about 53 MB; about 195 MB once unzipped).
+Go to [Releases](https://github.com/joshuakim-studio/job-tracker/releases/tag/v1.0.0) and download [`Job-Tracker-1.0.1-mac.zip`](https://github.com/joshuakim-studio/job-tracker/releases/download/v1.0.0/Job-Tracker-1.0.1-mac.zip) (about 53 MB; about 195 MB once unzipped).
 
 The zip contains:
 
-- `Job Tracker/Job Tracker.app` (compiled macOS app, version 1.0.0)
+- `Job Tracker/Job Tracker.app` (compiled macOS app, version 1.0.1)
 - `Job Tracker/READ ME FIRST.txt` (quick start notes)
 
 Also on Gumroad as pay what you want ($0+): [loomway.gumroad.com/l/mac-job-tracker](https://loomway.gumroad.com/l/mac-job-tracker).
+
+## What is new in 1.0.1
+
+- The last setup step now includes the "Open Job Tracker when you log in" switch, saved as soon as you tick or clear it.
+- The hint under that switch now says the app stays in the menu bar and that your Mac may tell you it can run in the background.
+- No other user-facing changes. Same features, same requirements.
 
 ## Requirements
 
@@ -29,7 +35,7 @@ Windows and Linux are not supported. This is a test version for Apple silicon Ma
 
 This test version is not checked by Apple yet, so your Mac will stop it once. Only go on if you trust the person who gave it to you.
 
-1. Double-click `Job-Tracker-1.0.0-mac.zip` to unzip it (or in Terminal: `tar -xf Job-Tracker-1.0.0-mac.zip`), then drag **Job Tracker** into your **Applications** folder.
+1. Double-click `Job-Tracker-1.0.1-mac.zip` to unzip it (or in Terminal: `tar -xf Job-Tracker-1.0.1-mac.zip`), then drag **Job Tracker** into your **Applications** folder.
 2. Double-click **Job Tracker** in Applications. Your Mac says it can't check the app. Close that message (do not choose Move to Trash).
 3. Open **System Settings**, then **Privacy & Security**. Scroll down to the message about Job Tracker and click **Open Anyway**. Enter your Mac password if asked, then click **Open Anyway** again.
 4. Open **Job Tracker** again and follow the setup.
@@ -61,6 +67,7 @@ The first-time setup walks you through your resume, your contact details, work a
 - Job Tracker fills in and sends real applications in your name. Start with the default setting, **Show me every answer first**, and only apply to jobs you actually want.
 - You are responsible for following each career site's terms and for the accuracy of everything you submit.
 - Job Tracker is not affiliated with Greenhouse, Ashby, Lever, or any other job board. Company names in the starter list are public information from public job boards.
+- Provided "as is", without warranty of any kind. See LICENSE for full terms.
 
 ## License
 
@@ -74,8 +81,8 @@ Third-party components bundled inside the app remain under their own licenses. Y
 
 Job Tracker is free. If it helped you, these paid templates from the same studio keep the lights on:
 
-- **[Ink & Grid: Interactive Resume Template](https://loomway.gumroad.com/l/ink-and-grid-framer-resume)** (Framer + Print PDF): a Swiss editorial web resume with a case study drawer, light and dark themes, and a one-page print PDF. $34, launch $29.
-- **[Custom Order & Production OS](https://loomway.gumroad.com/l/custom-order-production-os)** (Notion template for custom and handmade shops): order pipeline, proof approval, inventory, and customer message templates. $24, launch $14.
-- **[Seller Profit & Inventory OS](https://loomway.gumroad.com/l/seller-profit-inventory-os)** (Excel and Google Sheets for Etsy and Shopify sellers): paste raw order CSV exports, get real profit, fees, COGS, and stock alerts. $12, launch $9.
+- **[Ink & Grid: Interactive Resume Template](https://loomway.gumroad.com/l/ink-and-grid-framer-resume)** (Framer + Print PDF): a Swiss editorial web resume with a case study drawer, light and dark themes, and a one-page print PDF. $34.
+- **[Custom Order & Production OS](https://loomway.gumroad.com/l/custom-order-production-os)** (Notion template for custom and handmade shops): order pipeline, proof approval, inventory, and customer message templates. $15+.
+- **[Seller Profit & Inventory OS](https://loomway.gumroad.com/l/seller-profit-inventory-os)** (Excel and Google Sheets for Etsy and Shopify sellers): paste raw order CSV exports, get real profit, fees, COGS, and stock alerts. $12+.
 
 See everything at [loomway.gumroad.com](https://loomway.gumroad.com).
