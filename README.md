@@ -17,11 +17,12 @@ The zip contains:
 
 Also on Gumroad as pay what you want ($0+): [loomway.gumroad.com/l/mac-job-tracker](https://loomway.gumroad.com/l/mac-job-tracker).
 
-## What is new in 1.0.1
+## What changed in 1.0.1
 
-- The last setup step now includes the "Open Job Tracker when you log in" switch, saved as soon as you tick or clear it.
-- The hint under that switch now says the app stays in the menu bar and that your Mac may tell you it can run in the background.
-- No other user-facing changes. Same features, same requirements.
+- Job Tracker no longer opens at login by default. It only does if you tick "Open Job Tracker when you log in" on the last page of setup or in Settings, so macOS no longer shows the "can run in the background" notice that 1.0.0 triggered.
+- The last page of setup now includes that "Open Job Tracker when you log in" switch, and it saves as soon as you tick or clear it. The hint under the switch now says the app stays in the menu bar and that your Mac may tell you it can run in the background.
+- The build script now stops if the app is open from app/dist, and 1,563 automated tests pass on this build.
+- Same features, same requirements.
 
 ## Requirements
 
