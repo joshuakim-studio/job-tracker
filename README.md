@@ -2,6 +2,8 @@
 
 **A free macOS job search app. Version 1.0.1 (test release).**
 
+![Job Tracker for Mac: searches public company career pages and fills in applications before you send them](assets/job-tracker-launch-hero.png)
+
 Job Tracker searches public company career pages (Greenhouse, Ashby, Lever, and more) for openings that fit your titles and rules, fills in and submits applications, and lets you choose how it applies. To start, you see every answer before anything is sent.
 
 > **Release scope:** This repository hosts the compiled macOS app package. The release tag is `v1.0.0` and it hosts the current `1.0.1` test build as `Job-Tracker-1.0.1-mac.zip` (the tag name stays `v1.0.0` so existing links keep working). The zip contains `Job Tracker.app` and `READ ME FIRST.txt`. No Python source code is included in this repository or in the download.
@@ -59,6 +61,18 @@ Terminal shortcut (optional): `xattr -dr com.apple.quarantine "/Applications/Job
 - Stores what you enter on your Mac. Delete everything it keeps: **Settings > Your data > Delete all my data**.
 
 The first-time setup walks you through your resume, your contact details, work authorization and common questions, the job titles you want, and how to apply.
+
+## Preview
+
+**Sample data shown; the four fictional companies are not customers or partners.**
+
+**Search and match.** Job matches from public company career pages, with location, pay range, match score, and Apply, Skip, and Open posting buttons.
+
+![Search and match screen with sample job listings](assets/job-tracker-feature-search.png)
+
+**Review before sending.** In the default review mode, every pre-filled answer and a live form preview appear before you press Send application.
+
+![Review before sending screen with a pre-filled application and live form preview](assets/job-tracker-feature-review.png)
 
 ## Privacy and safety
 
