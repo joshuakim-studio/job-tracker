@@ -2,7 +2,7 @@
 
 **A free macOS job search app. Version 1.0.1 (test release).**
 
-Job Tracker watches company job pages, shows you the openings that fit, and fills in the applications. You choose how it applies. To start, you see every answer before anything is sent.
+Job Tracker searches public company career pages (Greenhouse, Ashby, Lever, and more) for openings that fit your titles and rules, fills in and submits applications, and lets you choose how it applies. To start, you see every answer before anything is sent.
 
 > **Release scope:** This repository hosts the compiled macOS app package. The release tag is `v1.0.0` and it hosts the current `1.0.1` test build as `Job-Tracker-1.0.1-mac.zip` (the tag name stays `v1.0.0` so existing links keep working). The zip contains `Job Tracker.app` and `READ ME FIRST.txt`. No Python source code is included in this repository or in the download.
 
@@ -47,15 +47,13 @@ Terminal shortcut (optional): `xattr -dr com.apple.quarantine "/Applications/Job
 
 ## What it does
 
-- Looks through company job pages and shows you the openings that fit your titles and rules.
-- Screens every posting against your own titles and rules.
-- Fills in job applications for you. You choose how it applies:
+- Searches public company career pages (Greenhouse, Ashby, Lever, and more) and filters openings to match your titles and rules. 151 US employers are preloaded in **Settings > Job search**, and you can add or remove companies.
+- Fills in and submits job applications for you. You choose how it applies:
   - **Show me every answer first** (default): it fills in the form and shows you each answer. Nothing is sent until you press Send application.
   - **Send when I press Apply**: you press Apply on a job, and it is filled in and sent without another check.
   - **Send strong matches without asking**: jobs that match well are applied to on their own. Everything else still waits for you.
 - Never asks for your Social Security number, date of birth, or bank details.
-- Never signs in to job sites or solves "I'm not a robot" checks for you.
-- Starts with 151 well-known US employers whose public job boards it can read (Greenhouse, Ashby, and Lever). You can add or remove companies in **Settings > Job search**.
+- Leaves login-gated job sites (such as LinkedIn or Indeed) and "I'm not a robot" checks (CAPTCHAs) to you.
 - Keeps running in the menu bar after setup. You can set it to open when you log in and to keep your Mac awake while it is plugged in (Settings > App).
 - AI is optional and off until you add your own key.
 - Stores what you enter on your Mac. Delete everything it keeps: **Settings > Your data > Delete all my data**.
