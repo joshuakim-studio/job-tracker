@@ -1,35 +1,37 @@
 # Job Tracker
 
-**A free macOS job search app. Version 1.0.1 (test release).**
+**A free macOS job search app. Version 1.1.2 (test release).**
 
 ![Job Tracker for Mac: searches public company career pages and fills in applications before you send them](assets/job-tracker-launch-hero.png)
 
 Job Tracker searches public company career pages (Greenhouse, Ashby, Lever, and more) for openings that fit your titles and rules, fills in and submits applications, and lets you choose how it applies. To start, you see every answer before anything is sent.
 
-> **Release scope:** This repository hosts the compiled macOS app package. The release tag is `v1.0.0` and it hosts the current `1.0.1` test build as `Job-Tracker-1.0.1-mac.zip` (the tag name stays `v1.0.0` so existing links keep working). The zip contains `Job Tracker.app` and `READ ME FIRST.txt`. No Python source code is included in this repository or in the download.
+> **Release scope:** This repository hosts the compiled macOS app package. The latest release is `v1.1.2`, hosting `Job-Tracker-1.1.2-mac.zip` (70,596,298 bytes, sha256 `05f85fcf33ae1c9de090ebc23939902bbf2aa55b77f470529563096bb5d4881c`). The zip contains `Job Tracker.app` and `READ ME FIRST.txt`. No Python source code is included in this repository or in the download.
 
 ## Download
 
-Go to [Releases](https://github.com/joshuakim-studio/job-tracker/releases/tag/v1.0.0) and download [`Job-Tracker-1.0.1-mac.zip`](https://github.com/joshuakim-studio/job-tracker/releases/download/v1.0.0/Job-Tracker-1.0.1-mac.zip) (about 53 MB; about 195 MB once unzipped).
+Go to [Releases](https://github.com/joshuakim-studio/job-tracker/releases/tag/v1.1.2) and download [`Job-Tracker-1.1.2-mac.zip`](https://github.com/joshuakim-studio/job-tracker/releases/download/v1.1.2/Job-Tracker-1.1.2-mac.zip) (70,596,298 bytes, about 70.6 MB).
 
 The zip contains:
 
-- `Job Tracker/Job Tracker.app` (compiled macOS app, version 1.0.1)
+- `Job Tracker/Job Tracker.app` (compiled macOS app, version 1.1.2)
 - `Job Tracker/READ ME FIRST.txt` (quick start notes)
 
 Also on Gumroad as pay what you want ($0+): [loomway.gumroad.com/l/mac-job-tracker](https://loomway.gumroad.com/l/mac-job-tracker).
 
-## What changed in 1.0.1
+## What is new in 1.1.2
 
-- Job Tracker no longer opens at login by default. It only does if you tick "Open Job Tracker when you log in" on the last page of setup or in Settings, so macOS no longer shows the "can run in the background" notice that 1.0.0 triggered.
-- The last page of setup now includes that "Open Job Tracker when you log in" switch, and it saves as soon as you tick or clear it. The hint under the switch now says the app stays in the menu bar and that your Mac may tell you it can run in the background.
-- The build script now stops if the app is open from app/dist, and 1,563 automated tests pass on this build.
-- Same features, same requirements.
+- **8,155 public company career pages** (Greenhouse, Ashby, Lever, plus Himalayas, Jobicy, and Remote OK), fixing a duplicate count bug where the sidebar previously showed 8,299.
+- **Update notification banner:** Checks GitHub Releases at most once every 24 hours (and via **Settings > App > Check for updates**). Shows a non-blocking banner with **Open download page** and **Dismiss**. Nothing is downloaded or installed silently.
+- **In-app feedback button and one-time prompt:** Adds a permanent **Send feedback** button in **Settings > App** (opens an anonymous Google Form in your browser), plus a one-time non-blocking prompt shown 3 days after first start and after at least 1 application sent.
+- **macOS 14 or later support** on Apple Silicon Macs (every bundled component declares macOS 14 support; tested on macOS 27).
+- **Clearer privacy wording:** Uses "No tracking. Your resume and answers are stored on your Mac. They leave it only when you apply or use a service you connect."
+- **1,759 automated tests pass** across both build setups, with zero private strings found.
 
 ## Requirements
 
 - A Mac with an Apple chip (M1 or newer)
-- macOS 27
+- macOS 14 or later (every bundled component declares macOS 14 support; tested on macOS 27)
 - An internet connection
 
 Windows and Linux are not supported. This is a test version for Apple silicon Macs.
@@ -38,7 +40,7 @@ Windows and Linux are not supported. This is a test version for Apple silicon Ma
 
 This test version is not checked by Apple yet, so your Mac will stop it once. Only go on if you trust the person who gave it to you.
 
-1. Double-click `Job-Tracker-1.0.1-mac.zip` to unzip it (or in Terminal: `tar -xf Job-Tracker-1.0.1-mac.zip`), then drag **Job Tracker** into your **Applications** folder.
+1. Double-click `Job-Tracker-1.1.2-mac.zip` to unzip it (or in Terminal: `tar -xf Job-Tracker-1.1.2-mac.zip`), then drag **Job Tracker** into your **Applications** folder.
 2. Double-click **Job Tracker** in Applications. Your Mac says it can't check the app. Close that message (do not choose Move to Trash).
 3. Open **System Settings**, then **Privacy & Security**. Scroll down to the message about Job Tracker and click **Open Anyway**. Enter your Mac password if asked, then click **Open Anyway** again.
 4. Open **Job Tracker** again and follow the setup.
@@ -49,7 +51,7 @@ Terminal shortcut (optional): `xattr -dr com.apple.quarantine "/Applications/Job
 
 ## What it does
 
-- Searches public company career pages (Greenhouse, Ashby, Lever, and more) and filters openings to match your titles and rules. 151 US employers are preloaded in **Settings > Job search**, and you can add or remove companies.
+- Searches public company career pages (Greenhouse, Ashby, Lever, and more) and filters openings to match your titles and rules. 8,155 public company career pages (Greenhouse, Ashby, Lever, and more) are searchable, plus remote boards (Himalayas, Jobicy, Remote OK) and optional connected sources (Google Jobs via your own SerpApi key, USAJOBS).
 - Fills in and submits job applications for you. You choose how it applies:
   - **Show me every answer first** (default): it fills in the form and shows you each answer. Nothing is sent until you press Send application.
   - **Send when I press Apply**: you press Apply on a job, and it is filled in and sent without another check.
@@ -76,7 +78,9 @@ The first-time setup walks you through your resume, your contact details, work a
 
 ## Privacy and safety
 
-- What you enter stays on your Mac, except what goes on the applications you send and to services you choose to connect.
+- No tracking. Your resume and answers are stored on your Mac. They leave it only when you apply or use a service you connect.
+- **Send feedback (optional):** Opens an anonymous Google Form in your browser and sends nothing itself. The form does not ask for your name or email address. Google sees your internet address.
+- **Update check:** Checks GitHub Releases for the newest version number at most once a day, or when you press **Check for updates**. Nothing about you, your resume, or how you use the app is sent. GitHub sees your internet address.
 - Job Tracker fills in and sends real applications in your name. Start with the default setting, **Show me every answer first**, and only apply to jobs you actually want.
 - You are responsible for following each career site's terms and for the accuracy of everything you submit.
 - Job Tracker is not affiliated with Greenhouse, Ashby, Lever, or any other job board. Company names in the starter list are public information from public job boards.
